@@ -1,0 +1,37 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Dev Hub
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img [ref=e8]
+        - textbox "Search apps…" [ref=e11]
+      - button "Export apps" [ref=e12] [cursor=pointer]:
+        - img [ref=e13]
+      - button "Import apps" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+      - button "Clear all apps" [ref=e20] [cursor=pointer]:
+        - img [ref=e21]
+  - main [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e26]: Apps
+      - button "Add App" [ref=e27] [cursor=pointer]:
+        - img [ref=e28]
+        - text: Add App
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e31]: "0"
+        - generic [ref=e32]: Apps
+      - generic [ref=e33]:
+        - generic [ref=e34]: "0"
+        - generic [ref=e35]: Live URLs
+      - generic [ref=e36]:
+        - generic [ref=e37]: "0"
+        - generic [ref=e38]: Repos
+      - generic [ref=e39]:
+        - generic [ref=e40]: "0"
+        - generic [ref=e41]: Technologies
+    - generic [ref=e43]:
+      - generic [ref=e44]: 🚀
+      - paragraph [ref=e45]:
+        - strong [ref=e46]: No apps yet.
+        - text: Click + Add App to get started.
